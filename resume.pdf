@@ -1,0 +1,80 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 4836 >>
+stream
+BT /F2 27 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 792 Tm (Shreyansh Pargniha) Tj ET
+BT /F2 13 Tf 0.12 0.26 0.39 rg 1 0 0 1 45 768 Tm (Student Developer | Backend Systems & AI Engineering) Tj ET
+BT /F1 10 Tf 0.28 0.36 0.43 rg 1 0 0 1 45 751 Tm (Chhattisgarh, India  \267  github.com/SP2502  \267  universalweather.vercel.app) Tj ET
+BT /F2 10.5 Tf 0.12 0.26 0.39 rg 1 0 0 1 45 729 Tm (PROFILE) Tj ET
+0.76 0.79 0.82 RG 0.6 w 45 720 m 550 720 l S
+BT /F1 10.5 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 708 Tm (Class 11 science student building open-source software with a focus on resilient backend infrastructure,) Tj ET
+BT /F1 10.5 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 694 Tm (system reliability, and AI-assisted automation. Interested in designing software that handles failures) Tj ET
+BT /F1 10.5 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 680 Tm (predictably, with explicit validation, testing, and recovery mechanisms.) Tj ET
+BT /F2 10.5 Tf 0.12 0.26 0.39 rg 1 0 0 1 45 658 Tm (SELECTED PROJECTS) Tj ET
+0.76 0.79 0.82 RG 0.6 w 45 649 m 550 649 l S
+BT /F2 11 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 633 Tm (Universal Weather API | Go \267 PostgreSQL \267 Redis) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 619 Tm (\225 Developed a self-hosted, versioned API gateway that normalizes weather and location data from) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 55 605 Tm (multiple providers, with policy-aware routing and scoped API keys.) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 591 Tm (\225 Designed bounded retries, circuit breakers, response validation, quota checks, request coalescing,) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 55 577 Tm (and stale-cache fallback to handle upstream failures.) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 563 Tm (\225 Published an MIT-licensed v0.1.0 preview; documented local validation with live providers, PostgreSQL,) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 55 549 Tm (Redis, Docker, and Windows/Ubuntu services.) Tj ET
+BT /F2 11 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 531 Tm (Aegis | Go \267 Flutter \267 Windows | In development) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 517 Tm (\225 Building a Windows content blocker and digital accountability app with local DNS filtering, SafeSearch) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 55 503 Tm (enforcement, and optional self-commitment or partner-assisted safeguards.) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 489 Tm (\225 Designing a Go background service and Flutter desktop interface, connected through Windows IPC;) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 55 475 Tm (end-to-end Windows validation is ongoing.) Tj ET
+BT /F2 10.5 Tf 0.12 0.15 0.19 rg 1 0 0 1 55 458 Tm (Aegis Database \(component\) | Go \267 GitHub Actions) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 444 Tm (\225 Built a deterministic domain-list compilation pipeline covering 4.04 million unique domains in the) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 55 430 Tm (October 2026 dataset across four categories.) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 416 Tm (\225 Implemented normalization, deduplication, safety gates, SHA-256 integrity checks, Ed25519 signing,) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 55 402 Tm (and an offline verifier; compared sorted-index and trie trade-offs.) Tj ET
+BT /F2 11 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 384 Tm (ARGUS | JavaScript \267 Node.js \267 Mineflayer) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 370 Tm (\225 Developing a modular Minecraft automation agent for goal-driven task execution, with command) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 55 356 Tm (handling, state management, navigation, and recovery components.) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 342 Tm (\225 Investigating live-server compatibility and reliability; higher-level autonomous behavior remains) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 55 328 Tm (under development.) Tj ET
+BT /F2 10.5 Tf 0.12 0.26 0.39 rg 1 0 0 1 45 306 Tm (TECHNICAL SKILLS) Tj ET
+0.76 0.79 0.82 RG 0.6 w 45 297 m 550 297 l S
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 285 Tm (Languages & frameworks: Go, JavaScript, Python, Node.js, Flutter \(project experience\)) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 271 Tm (Backend & infrastructure: REST APIs, PostgreSQL, Redis, SQLite, Docker, GitHub Actions, Git) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 257 Tm (Engineering interests: Fault tolerance, automated testing, API design, secure update pipelines,) Tj ET
+BT /F1 10.3 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 243 Tm (agent orchestration) Tj ET
+BT /F2 10.5 Tf 0.12 0.26 0.39 rg 1 0 0 1 45 221 Tm (EDUCATION) Tj ET
+0.76 0.79 0.82 RG 0.6 w 45 212 m 550 212 l S
+BT /F2 10.5 Tf 0.12 0.15 0.19 rg 1 0 0 1 45 200 Tm (Class XI \227 Science \(Physics, Chemistry, Mathematics\) | Currently studying, India) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Title (Shreyansh Pargniha - CV) /Author (Shreyansh Pargniha) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
+0000005337 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+5420
+%%EOF
